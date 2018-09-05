@@ -100,7 +100,6 @@ Starting with a fresh install of Ubuntu 16.04 LTS the following steps were taken
         >  &nbsp;&nbsp;`DocumentRoot "/var/www/oasis/"` <br />
         >  &nbsp;&nbsp;`ErrorLog ${APACHE_LOG_DIR}/error.ErrorLog` <br />
         >`</VirtualHost>`
-
 1. Enable oasis
     1. `sudo a2ensite oasis.conf`
     1. `service apache2 reload`
