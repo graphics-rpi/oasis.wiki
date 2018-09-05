@@ -39,9 +39,8 @@ Starting with a fresh install of Ubuntu 16.04 LTS the following steps were taken
 1. To run file do `sh <filename>.sh`
 1. Install in default location
 1. Rename folder to OptiX
-
 1. Download oasis_dependencies from graphics_rpi repository
-1. `git clone “https://github.com/graphics-rpi/oasis_dependencies”`
+    1. `git clone “https://github.com/graphics-rpi/oasis_dependencies”`
 
 ## Remesher
 1. Go into oasis_dependencies
